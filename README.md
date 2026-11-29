@@ -65,7 +65,7 @@ config/lives.json   ──► scripts/live.py   ──► output/live.*（直播
 ## 当前源状态
 
 <!-- STATUS-START -->
-> 自动更新于 2026-11-29 05:57（12/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
+> 自动更新于 2026-11-29 19:16（12/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
 
 | 源 | 状态 | 生效地址 | 站点 | 错误 |
 |---|---|---|---|---|
@@ -75,7 +75,7 @@ config/lives.json   ──► scripts/live.py   ──► output/live.*（直播
 | 摸鱼 | ✅ | http://我不是.摸鱼儿.cc/ | 104 | - |
 | 小米 | ✅ | https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpide... | 44 | - |
 | 小盒子（单仓） | ✅ | http://xhztv.top/xhz/ | 54 | - |
-| 潇洒 | ✅ | https://9877.kstore.space/sun.json | 115 | - |
+| 潇洒 | ✅ | https://raw.githubusercontent.com/qist/tvbox/master/xiaos... | 115 | - |
 | FongMi（本地/WebDAV示例） | ✅ | https://raw.githubusercontent.com/FongMi/CatVodSpider/mai... | 3 | - |
 | qist家庭合集 | ✅ | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json | 161 | - |
 | 南风 | ✅ | https://raw.githubusercontent.com/yoursmile66/TVBox/main/... | 96 | - |
@@ -86,7 +86,7 @@ config/lives.json   ──► scripts/live.py   ──► output/live.*（直播
 ## 直播源状态
 
 <!-- LIVE-START -->
-> 直播源自动更新于 2026-11-29 06:05：上游 4/4 可用，产出 **372** 频道 / **688** 条有效地址（原始 1812，测速剔除失效 1124）。 手动触发：Actions → update → Run workflow。
+> 直播源自动更新于 2026-11-29 19:24：上游 4/4 可用，产出 **375** 频道 / **685** 条有效地址（原始 1812，测速剔除失效 1127）。 手动触发：Actions → update → Run workflow。
 
 | 直播源 | 状态 | 生效地址 | 素材条目 | 贡献地址 | 错误 |
 |---|---|---|---|---|---|
