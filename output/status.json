@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02 20:48:14",
+ "updated_at": "2026-12-04 00:58:14",
  "repo": "JianghaoPi/my-tvbox-sources",
  "summary": {
   "total": 12,
@@ -13,7 +13,7 @@
   "source_id": "qist",
   "source_name": "qist家庭合集",
   "cached": false,
-  "sites": 165,
+  "sites": 164,
   "policy": "complete_config_fallback"
  },
  "disabled_sources": [
@@ -42,12 +42,11 @@
    "used_url": "http://肥猫.net/",
    "error": null,
    "sites": 41,
-   "latency_ms": 1763,
+   "latency_ms": 1663,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": "2026-11-30 20:43:03",
    "latency_trend_ms": [
-    2271,
     2043,
     2135,
     2424,
@@ -56,7 +55,8 @@
     1769,
     74748,
     1073,
-    1763
+    1763,
+    1663
    ]
   },
   {
@@ -67,12 +67,11 @@
    "used_url": "https://www.饭太硬.cc/tv",
    "error": null,
    "sites": 50,
-   "latency_ms": 594,
+   "latency_ms": 1169,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": "2026-11-19 19:03:35",
    "latency_trend_ms": [
-    906,
     796,
     713,
     691,
@@ -81,7 +80,8 @@
     1156,
     731,
     715,
-    594
+    594,
+    1169
    ]
   },
   {
@@ -91,13 +91,12 @@
    "cached": false,
    "used_url": "https://d.kstore.dev/download/9280/wex.json",
    "error": null,
-   "sites": 95,
-   "latency_ms": 1451,
+   "sites": 98,
+   "latency_ms": 1777,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": null,
    "latency_trend_ms": [
-    1012,
     1904,
     1364,
     1366,
@@ -106,7 +105,8 @@
     1182,
     1274,
     1335,
-    1451
+    1451,
+    1777
    ]
   },
   {
@@ -117,12 +117,11 @@
    "used_url": "http://我不是.摸鱼儿.cc/",
    "error": null,
    "sites": 104,
-   "latency_ms": 2850,
+   "latency_ms": 5490,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": "2026-11-19 19:03:35",
    "latency_trend_ms": [
-    2040,
     4458,
     3565,
     3158,
@@ -131,7 +130,8 @@
     2868,
     7080,
     2172,
-    2850
+    2850,
+    5490
    ]
   },
   {
@@ -142,12 +142,11 @@
    "used_url": "https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/main/json/demo.json",
    "error": null,
    "sites": 47,
-   "latency_ms": 6481,
+   "latency_ms": 1905,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": "2026-11-26 19:44:02",
    "latency_trend_ms": [
-    1456,
     13539,
     1653,
     1772,
@@ -156,7 +155,8 @@
     1688,
     1537,
     1030,
-    6481
+    6481,
+    1905
    ]
   },
   {
@@ -167,12 +167,11 @@
    "used_url": "http://xhztv.top/xhz/",
    "error": null,
    "sites": 54,
-   "latency_ms": 326,
+   "latency_ms": 362,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": null,
    "latency_trend_ms": [
-    103,
     165,
     289,
     292,
@@ -181,7 +180,8 @@
     373,
     284,
     229,
-    326
+    326,
+    362
    ]
   },
   {
@@ -191,13 +191,12 @@
    "cached": false,
    "used_url": "https://9877.kstore.space/sun.json",
    "error": null,
-   "sites": 117,
-   "latency_ms": 2746,
+   "sites": 116,
+   "latency_ms": 2125,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": "2026-11-19 19:03:35",
    "latency_trend_ms": [
-    2120,
     1940,
     1606,
     1367,
@@ -206,7 +205,8 @@
     52423,
     1692,
     1503,
-    2746
+    2746,
+    2125
    ]
   },
   {
@@ -217,12 +217,11 @@
    "used_url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
    "error": null,
    "sites": 3,
-   "latency_ms": 105,
+   "latency_ms": 213,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": null,
    "latency_trend_ms": [
-    163,
     18,
     88,
     87,
@@ -231,7 +230,8 @@
     277,
     100,
     65,
-    105
+    105,
+    213
    ]
   },
   {
@@ -241,13 +241,12 @@
    "cached": false,
    "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
    "error": null,
-   "sites": 165,
-   "latency_ms": 116,
+   "sites": 164,
+   "latency_ms": 308,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": null,
    "latency_trend_ms": [
-    206,
     41,
     101,
     102,
@@ -256,7 +255,8 @@
     270,
     357,
     189,
-    116
+    116,
+    308
    ]
   },
   {
@@ -267,12 +267,11 @@
    "used_url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
    "error": null,
    "sites": 96,
-   "latency_ms": 734,
+   "latency_ms": 946,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": "2026-11-30 20:43:03",
    "latency_trend_ms": [
-    896,
     816,
     858,
     757,
@@ -281,7 +280,8 @@
     1148,
     2769,
     734,
-    734
+    734,
+    946
    ]
   },
   {
@@ -292,12 +292,11 @@
    "used_url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
    "error": null,
    "sites": 48,
-   "latency_ms": 164,
+   "latency_ms": 190,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": null,
    "latency_trend_ms": [
-    208,
     76,
     125,
     85,
@@ -306,7 +305,8 @@
     208,
     167,
     92,
-    164
+    164,
+    190
    ]
   },
   {
@@ -317,12 +317,11 @@
    "used_url": "https://raw.liucn.cc/box/m.json",
    "error": null,
    "sites": 234,
-   "latency_ms": 401,
+   "latency_ms": 289,
    "consecutive_failures": 0,
-   "last_success_at": "2026-12-02 20:48:14",
+   "last_success_at": "2026-12-04 00:58:14",
    "last_failure_at": null,
    "latency_trend_ms": [
-    375,
     416,
     322,
     245,
@@ -331,7 +330,8 @@
     421,
     300,
     337,
-    401
+    401,
+    289
    ]
   }
  ]
