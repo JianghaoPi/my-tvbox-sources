@@ -1,0 +1,3904 @@
+{
+ "runs": [
+  {
+   "ts": "2026-11-06 18:15:02",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117660
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39569
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 279
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 15285
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 26852
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24366
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39860
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12431
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 208
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 540
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 180
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 106
+    }
+   }
+  },
+  {
+   "ts": "2026-11-07 04:43:52",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 116486
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39436
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 188
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14001
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25718
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24395
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 40313
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12317
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 72
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 427
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 314
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 294
+    }
+   }
+  },
+  {
+   "ts": "2026-11-07 17:31:39",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 119347
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39635
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 264
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 15025
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25778
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24679
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42736
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12344
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 187
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 920
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 127
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 92
+    }
+   }
+  },
+  {
+   "ts": "2026-11-08 03:17:34",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 116659
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39095
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 214
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14037
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25774
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24630
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39062
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12272
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 199
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 483
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 161
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 112
+    }
+   }
+  },
+  {
+   "ts": "2026-11-08 17:48:55",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117617
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39427
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 252
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 13770
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25743
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24698
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42269
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12249
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 117
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 525
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 27
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 85
+    }
+   }
+  },
+  {
+   "ts": "2026-11-09 03:19:40",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117239
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39088
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 287
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14439
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25653
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24561
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42653
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12431
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 197
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 651
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 287
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 168
+    }
+   }
+  },
+  {
+   "ts": "2026-11-09 18:44:55",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 118116
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38831
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 385
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 16470
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 26094
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25594
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42785
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12249
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 390
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 706
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 58
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 42
+    }
+   }
+  },
+  {
+   "ts": "2026-11-10 07:43:38",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117213
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39300
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 312
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 15256
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25588
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24929
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42566
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12596
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 240
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 755
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 140
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 98
+    }
+   }
+  },
+  {
+   "ts": "2026-11-10 18:42:35",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 118254
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39431
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 315
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 15025
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 26938
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24803
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 36835
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12259
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 164
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 868
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 84
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 120
+    }
+   }
+  },
+  {
+   "ts": "2026-11-11 05:11:23",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117398
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39495
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 288
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14616
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25898
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24804
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42472
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12317
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 184
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 957
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 110
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 120
+    }
+   }
+  },
+  {
+   "ts": "2026-11-11 18:08:31",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 116528
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39121
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 159
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14106
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25313
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24399
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39828
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12323
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 72
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 538
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 131
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 180
+    }
+   }
+  },
+  {
+   "ts": "2026-11-12 05:44:33",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117645
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38922
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 318
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14305
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25920
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24531
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39787
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12215
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 230
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 1032
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 134
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 95
+    }
+   }
+  },
+  {
+   "ts": "2026-11-12 18:33:50",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 120101
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38265
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 521
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14513
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25394
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24580
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 36826
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12271
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 147
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 683
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 66
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 60
+    }
+   }
+  },
+  {
+   "ts": "2026-11-13 05:44:24",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117585
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39476
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 369
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14858
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25848
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25285
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42715
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12598
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 172
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 788
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 117
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 66
+    }
+   }
+  },
+  {
+   "ts": "2026-11-13 18:27:34",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117701
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38810
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 232
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 13887
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25883
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24843
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 74632
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12278
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 144
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 572
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 101
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 167
+    }
+   }
+  },
+  {
+   "ts": "2026-11-14 05:10:43",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 118019
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39639
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 320
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14656
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25582
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25017
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42110
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12310
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 154
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 712
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 135
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 65
+    }
+   }
+  },
+  {
+   "ts": "2026-11-14 17:44:05",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 118521
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38989
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 242
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14938
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25852
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24762
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42582
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12586
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 188
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 736
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 98
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 131
+    }
+   }
+  },
+  {
+   "ts": "2026-11-15 03:42:04",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 116457
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38738
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 170
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 13897
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25556
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25082
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42287
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12161
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 25
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 471
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 136
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 100
+    }
+   }
+  },
+  {
+   "ts": "2026-11-15 18:16:17",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117393
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39494
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 379
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14475
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25594
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25056
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 40303
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12459
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 156
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 666
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 74
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 78
+    }
+   }
+  },
+  {
+   "ts": "2026-11-16 04:07:41",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 121913
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 40484
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 352
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14789
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 26078
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24547
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38487
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12325
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 160
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 1072
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 5134
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 106
+    }
+   }
+  },
+  {
+   "ts": "2026-11-16 18:28:29",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117753
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39027
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 365
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14872
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25487
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24755
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42727
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12249
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 152
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 601
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 64
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 53
+    }
+   }
+  },
+  {
+   "ts": "2026-11-17 07:39:49",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 116150
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 37632
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 192
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14155
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25346
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24210
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 14484
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12394
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 113
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 683
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 81
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 105
+    }
+   }
+  },
+  {
+   "ts": "2026-11-17 19:26:37",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117684
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39399
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 305
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 21370
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25357
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24990
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 42588
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12462
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 195
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 916
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 105
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 74
+    }
+   }
+  },
+  {
+   "ts": "2026-11-18 06:48:00",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117226
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 37782
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 267
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14844
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24891
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24130
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 13526
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12243
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 156
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 867
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 48
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 38
+    }
+   }
+  },
+  {
+   "ts": "2026-11-18 18:59:34",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117640
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39751
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 251
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 14330
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25869
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24445
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 40095
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12266
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 186
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 817
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 136
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 97
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19 06:32:12",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 116821
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38386
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 253
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 13947
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 25754
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24795
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 38102
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12338
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 143
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 115691
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 79
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 104
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19 19:03:35",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 117909
+    },
+    "fantaiying": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 39450
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 286
+    },
+    "ouge": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 13960
+    },
+    "moyu": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 26430
+    },
+    "ok": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 24645
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 74749
+    },
+    "qiaoji": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 12190
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 113
+    },
+    "xiaosa": {
+     "ok": false,
+     "cached": false,
+     "latency_ms": 70116
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 27
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 65
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19 22:44:30",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2065
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 367
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1227
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 40466
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2476
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1735
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2449
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 313
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 805
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 520
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 9
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 307
+    }
+   }
+  },
+  {
+   "ts": "2026-11-19 22:57:04",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3987
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 921
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1364
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3584
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2004
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 161
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2691
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 31
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 203
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 788
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 97
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 566
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20 06:30:59",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1508
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 700
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1751
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3114
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1076
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 289
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1098
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 129
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 118
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 768
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 118
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 424
+    }
+   }
+  },
+  {
+   "ts": "2026-11-20 18:45:29",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2312
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 484
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1329
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2599
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1181
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 303
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1713
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 93
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 171
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 751
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 95
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 237
+    }
+   }
+  },
+  {
+   "ts": "2026-11-21 06:04:05",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2040
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 634
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 10850
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2143
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 946
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 67
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 938
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 246
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 207
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 726
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 349
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 509
+    }
+   }
+  },
+  {
+   "ts": "2026-11-21 18:28:58",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1644
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 871
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1113
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3179
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2431
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 391
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2427
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 101
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 147
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 746
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 93
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 301
+    }
+   }
+  },
+  {
+   "ts": "2026-11-22 04:43:12",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2110
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 668
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1821
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3586
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 825
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 375
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3393
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 164
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 324
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 962
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 181
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 505
+    }
+   }
+  },
+  {
+   "ts": "2026-11-22 18:33:46",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 33471
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 807
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1180
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2907
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1328
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 130
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2294
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 265
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 763
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1091
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 290
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 310
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23 04:54:55",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 75041
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 897
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1116
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2593
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 945
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 157
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1086
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 125
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 140
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1007
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 779
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 325
+    }
+   }
+  },
+  {
+   "ts": "2026-11-23 19:33:53",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2060
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1185
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2991
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 4428
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1483
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 286
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 54299
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 111
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 80
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 977
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 124
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 164
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24 09:57:58",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2053
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1115
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1382
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3575
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1534
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 288
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1588
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 92
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 145
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 930
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1942
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 150
+    }
+   }
+  },
+  {
+   "ts": "2026-11-24 21:07:16",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 6677
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 939
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1425
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 8005
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 8548
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 450
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1300
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 216
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 347
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 884
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 239
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 412
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25 07:41:56",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 4437
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 984
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1058
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2914
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2159
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 191
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1324
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 307
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 301
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 763
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 221
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 407
+    }
+   }
+  },
+  {
+   "ts": "2026-11-25 19:54:56",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2428
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1263
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 10975
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3013
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1529
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 142
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1500
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 209
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 332
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1021
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 265
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 981
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26 07:25:50",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2126
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1510
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1343
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2918
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1544
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 389
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1340
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 174
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 223
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 875
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 326
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 453
+    }
+   }
+  },
+  {
+   "ts": "2026-11-26 19:44:02",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 8348
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 933
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2023
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 4793
+    },
+    "xiaomi": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 21882
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 102
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1114
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 156
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 227
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 718
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 160
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 376
+    }
+   }
+  },
+  {
+   "ts": "2026-11-27 07:25:03",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2271
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 906
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1012
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2040
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1456
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 103
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2120
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 163
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 206
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 896
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 208
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 375
+    }
+   }
+  },
+  {
+   "ts": "2026-11-27 19:37:35",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2043
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 796
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1904
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 4458
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 13539
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 165
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1940
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 18
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 41
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 816
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 76
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 416
+    }
+   }
+  },
+  {
+   "ts": "2026-11-28 07:05:41",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2135
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 713
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1364
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3565
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1653
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 289
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1606
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 88
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 101
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 858
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 125
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 322
+    }
+   }
+  },
+  {
+   "ts": "2026-11-28 19:11:20",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2424
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 691
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1366
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3158
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1772
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 292
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1367
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 87
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 102
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 757
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 85
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 245
+    }
+   }
+  },
+  {
+   "ts": "2026-11-29 05:57:41",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2123
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 473
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 11339
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3141
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1780
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 328
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1575
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 127
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 128
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1078
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 130
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 192
+    }
+   }
+  },
+  {
+   "ts": "2026-11-29 19:16:13",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3046
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 619
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1378
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 4659
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1766
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 350
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 6693
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 191
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 336
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 910
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 172
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 370
+    }
+   }
+  },
+  {
+   "ts": "2026-11-30 05:59:41",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1769
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1156
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1182
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2868
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1688
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 373
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 52423
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 277
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 270
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1148
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 208
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 421
+    }
+   }
+  },
+  {
+   "ts": "2026-11-30 20:43:03",
+   "sources": {
+    "feimao": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 74748
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 731
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1274
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 7080
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1537
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 284
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1692
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 100
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 357
+    },
+    "nanfeng": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 2769
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 167
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 300
+    }
+   }
+  },
+  {
+   "ts": "2026-12-01 13:20:04",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1073
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 715
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1335
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2172
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1030
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 229
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1503
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 65
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 189
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 734
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 92
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 337
+    }
+   }
+  },
+  {
+   "ts": "2026-12-02 20:48:14",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1763
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 594
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1451
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2850
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 6481
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 326
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2746
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 105
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 116
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 734
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 164
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 401
+    }
+   }
+  },
+  {
+   "ts": "2026-12-04 00:58:14",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1663
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1169
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1777
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 5490
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1905
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 362
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2125
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 213
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 308
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 946
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 190
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 289
+    }
+   }
+  },
+  {
+   "ts": "2026-12-04 21:44:48",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 3637
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 497
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1430
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 6651
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 15356
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 280
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1504
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 95
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 123
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 959
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 53
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 194
+    }
+   }
+  },
+  {
+   "ts": "2026-12-05 06:15:28",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1596
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 760
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1050
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2775
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2134
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 193
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1403
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 103
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 332
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 872
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 99
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 421
+    }
+   }
+  },
+  {
+   "ts": "2026-12-05 19:21:59",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 7363
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1152
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1034
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2547
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1959
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 221
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1478
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 84
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 171
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 734
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 69
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 405
+    }
+   }
+  },
+  {
+   "ts": "2026-12-06 06:05:49",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1828
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 819
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1001
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2351
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1486
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 52
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 796
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 170
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 228
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 873
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 162
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 482
+    }
+   }
+  },
+  {
+   "ts": "2026-12-06 19:13:13",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1752
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1199
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2233
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 5609
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1234
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 373
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1424
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 147
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 301
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 866
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 311
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 372
+    }
+   }
+  },
+  {
+   "ts": "2026-12-07 06:11:11",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1723
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 949
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1307
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2837
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1425
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 468
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1505
+    },
+    "fongmi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 156
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 370
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1209
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 235
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 526
+    }
+   }
+  }
+ ]
+}
