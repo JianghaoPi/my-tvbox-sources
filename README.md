@@ -40,6 +40,19 @@ config/lives.json   ──► scripts/live.py   ──► output/live.*（直播
 - `shield.json` / `live_shield.json` / `update_shield.json` — README 徽章数据（源健康 / 直播 / 更新时间）
 - `docs/index.html` — 健康看板（gh-pages 分支托管，见上方"健康看板"）
 
+### CNB 资源同步（减少电视访问 GitHub）
+
+CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把订阅中的配置、默认入口及直播清单引用的 GitHub 静态资源同步到本仓库，再把引用改为 CNB 地址。覆盖 JAR、JS/Python、规则 JSON、直播列表和静态图片，也处理 JS 的相对模块导入、GitHub raw 代理地址和 jsDelivr `/gh/` 地址。
+
+- 电视继续使用原来的 CNB `output/aggregate.json`；GitHub 侧保持原有产物行为。
+- `output/mirror/` 使用内容及依赖决定的不可变地址，保留旧文件供已缓存配置使用。JAR 保持原始字节并核对配置声明的 MD5；新资源和配置在一次 Git 提交中发布。
+- 上游暂时不可达时，可以沿用本仓库中校验通过的旧资源。默认首站和顶层 JAR 的已识别依赖缺失，或者 JAR MD5 不匹配，会阻止这批产物发布；其他站点的失败会记录并保留原地址。
+- `output/mirror_manifest.json` 记录同步资源、缓存、失败和剩余 GitHub URL。默认入口仍保留完整站点列表，不靠删除站点提速。
+- 这是静态资源同步，无法改写 JAR 二进制内部、脚本运行时拼接的地址，也不会把 GitHub Pages 上的动态网站变成静态镜像。少数不可达的可选图片、网站或运行时请求仍可能访问 GitHub；报告中的版权/说明链接不一定是网络请求。
+- 不自动删除历史资源；后续若清理仓库体积，须考虑电视缓存仍引用旧地址。修改改写规则时应递增 `scripts/mirror.py` 的 `VERSION`，避免覆盖已发布资源。
+
+本地隔离验证可用 `python scripts/mirror.py --output /tmp/cnb-preview/output --base https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output`。输入应是 CNB 平台生成的产物；离线回归增加 `python scripts/selftest_mirror.py`。启动问题的调查见 [分析报告](docs/startup-analysis-2026-12-07.md)。
+
 本地调试：`pip install -r requirements.txt && python scripts/update.py && python scripts/live.py --aggregate output/aggregate.json`
 
 ## 2026-11-19 源维护

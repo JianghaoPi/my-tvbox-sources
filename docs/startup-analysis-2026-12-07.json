@@ -1,0 +1,829 @@
+{
+  "checked_at": "2026-12-07T15:41:16.941828+08:00",
+  "scope": "Read-only public configuration and source-code inspection; no TV access; no third-party JAR or JS executed; no playback test",
+  "user_observation": {
+    "client": "FongMi modified build, exact version unknown",
+    "entry": "CNB output/aggregate.json",
+    "symptom": "startup spinner before home, 5-10 minutes",
+    "github_network": "poor at home"
+  },
+  "network_scope": "Investigation host only; not television or home network; no uncached latency guarantees",
+  "requests": [
+    {
+      "name": "github-output-aggregate.json",
+      "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/aggregate.json",
+      "status": 200,
+      "ttfb_s": 0.016,
+      "final_url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/aggregate.json",
+      "bytes": 62325,
+      "sha256": "5b183332025868254bfb96877bb60a11d898625653efc48fdcffa1c55864ddc6",
+      "headers": {
+        "Content-Length": "62325",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"23e1dc26ec9ffd72dd7c3e8f5d496c2bce401194265a1d55711039fe75fbb447\""
+      },
+      "sites": 162,
+      "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8",
+      "wallpaper": "https://wallpaper-1tg.pages.dev/",
+      "parses": 29,
+      "lives": 4,
+      "total_s": 0.017
+    },
+    {
+      "name": "github-output-status.json",
+      "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/status.json",
+      "status": 200,
+      "ttfb_s": 0.371,
+      "final_url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/status.json",
+      "bytes": 6354,
+      "sha256": "22ec7249e4f0d7624f087ed1bdc875d0abc43ac78a5517845bafe33f4bb0d9fe",
+      "headers": {
+        "Content-Length": "6354",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"9317e2b4839704d79057e54a3ec8c9b33e0576dcc6a2c3e126d5a05836ec1903\""
+      },
+      "updated_at": "2026-12-07 06:11:11",
+      "aggregate": {
+        "source_id": "qist",
+        "source_name": "qist家庭合集",
+        "cached": false,
+        "sites": 162,
+        "policy": "complete_config_fallback"
+      },
+      "summary": {
+        "total": 12,
+        "ok": 12,
+        "cached": 0,
+        "disabled": 3,
+        "runs_tracked": 60
+      },
+      "total_s": 0.371
+    },
+    {
+      "name": "github-output-subscribe.json",
+      "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/subscribe.json",
+      "status": 200,
+      "ttfb_s": 0.272,
+      "final_url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/output/subscribe.json",
+      "bytes": 1611,
+      "sha256": "a4729634a18a0c2a0095f2a013682993f6475765833dfc63e5379f1bc1b3bd52",
+      "headers": {
+        "Content-Length": "1611",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"6f82787d8e6d79bd0473fcf67ac98ae42ac440815fe2b847eb8bf4c82e494071\""
+      },
+      "subscriptions": 12,
+      "total_s": 0.272
+    },
+    {
+      "name": "github-config-sources.json",
+      "url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/config/sources.json",
+      "status": 200,
+      "ttfb_s": 0.305,
+      "final_url": "https://raw.githubusercontent.com/JianghaoPi/my-tvbox-sources/main/config/sources.json",
+      "bytes": 4373,
+      "sha256": "f620ef234052383d65a1e61def8568c105c1d53beeba17be6cd8b43784b4762e",
+      "headers": {
+        "Content-Length": "4373",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"3f703f296eabbf2a0173fc72247cda870bf9ec9cbe9bdec9a421d6fc7a40be08\""
+      },
+      "total_s": 0.306
+    },
+    {
+      "name": "cnb-output-aggregate.json",
+      "url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/aggregate.json",
+      "status": 200,
+      "ttfb_s": 0.358,
+      "final_url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/aggregate.json",
+      "bytes": 62319,
+      "sha256": "b108083fd23926bfb026664785ff26c6b0a31e9a2077445f22dd11f6f3a1d4d7",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Etag": "f9cc8c5c0a2ab804557cacf9551ec14fc14153bf",
+        "Cache-Control": "no-cache"
+      },
+      "sites": 162,
+      "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;eed94600331e52c853b7d62f621967c8",
+      "wallpaper": "https://wallpaper-1tg.pages.dev/",
+      "parses": 29,
+      "lives": 4,
+      "total_s": 0.423
+    },
+    {
+      "name": "cnb-output-status.json",
+      "url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/status.json",
+      "status": 200,
+      "ttfb_s": 0.361,
+      "final_url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/status.json",
+      "bytes": 6323,
+      "sha256": "3e3d64f60495c401fa75f5412ebe2e91b47f313d6d6805f6a4c80d12d2bef275",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Etag": "03870b8c2435a693b1bf7900e91be186d271a901",
+        "Cache-Control": "no-cache"
+      },
+      "updated_at": "2026-12-07 11:01:18",
+      "aggregate": {
+        "source_id": "qist",
+        "source_name": "qist家庭合集",
+        "cached": false,
+        "sites": 162,
+        "policy": "complete_config_fallback"
+      },
+      "summary": {
+        "total": 12,
+        "ok": 12,
+        "cached": 0,
+        "disabled": 3,
+        "runs_tracked": 60
+      },
+      "total_s": 0.362
+    },
+    {
+      "name": "cnb-output-subscribe.json",
+      "url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/subscribe.json",
+      "status": 200,
+      "ttfb_s": 0.374,
+      "final_url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/subscribe.json",
+      "bytes": 1539,
+      "sha256": "910c5666ee89884c92b966be3cb996a5c4fc6b4e5fb00609d7de1f4919cb3610",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": "1539",
+        "Etag": "c1e2422b5373e228daee0edd9c44b0f2e0e6f05e",
+        "Cache-Control": "no-cache"
+      },
+      "subscriptions": 12,
+      "total_s": 0.374
+    },
+    {
+      "name": "cnb-config-sources.json",
+      "url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/config/sources.json",
+      "status": 200,
+      "ttfb_s": 0.354,
+      "final_url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/config/sources.json",
+      "bytes": 4373,
+      "sha256": "f620ef234052383d65a1e61def8568c105c1d53beeba17be6cd8b43784b4762e",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Etag": "3e468f4f87ed573a55cc3bf4867e3c30437eabd8",
+        "Cache-Control": "no-cache"
+      },
+      "total_s": 0.355
+    },
+    {
+      "name": "VodConfig.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/config/VodConfig.java",
+      "status": 200,
+      "ttfb_s": 0.407,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/config/VodConfig.java",
+      "bytes": 11191,
+      "sha256": "9db600f4378a2c69ffcbea3aa51cd6012bbb57f9f29ee442035e96123acebcb8",
+      "headers": {
+        "Content-Length": "11191",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"d44b8869892b5a35f0f2760bee422a93ee196fb9632bfe07739068a6133b40f0\""
+      },
+      "total_s": 0.407
+    },
+    {
+      "name": "JarLoader.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/loader/JarLoader.java",
+      "status": 200,
+      "ttfb_s": 0.241,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/loader/JarLoader.java",
+      "bytes": 9910,
+      "sha256": "f7e1cb682674c0370f420f8ce86172734a2485cce4d8f845044679714e025301",
+      "headers": {
+        "Content-Length": "9910",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"9951f098b9415eac585f38a6406ff22ee9ee16868274234e67183ba5300e4683\""
+      },
+      "total_s": 0.242
+    },
+    {
+      "name": "JsLoader.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/loader/JsLoader.java",
+      "status": 200,
+      "ttfb_s": 0.367,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/loader/JsLoader.java",
+      "bytes": 1515,
+      "sha256": "db85e4f7e35efa6057c540b58a1c8c996dd0126d5b7cc3eed0e928d9390bcedc",
+      "headers": {
+        "Content-Length": "1515",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"f85d66481123f51e023687163d7bde227ab0eeef2030d19f3cf07dd5631da13b\""
+      },
+      "total_s": 0.368
+    },
+    {
+      "name": "SiteViewModel.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/model/SiteViewModel.java",
+      "status": 200,
+      "ttfb_s": 0.262,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/model/SiteViewModel.java",
+      "bytes": 4654,
+      "sha256": "34d58e53fd7225e30267f7cbfeb2403f9d6fa7d40709d2ae70c2cec6ce431904",
+      "headers": {
+        "Content-Length": "4654",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"9dd4b68893647eb938f0761bccad8def791a10b22249fd7b90a09e60e7d07a24\""
+      },
+      "total_s": 0.263
+    },
+    {
+      "name": "LiveConfig.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/config/LiveConfig.java",
+      "status": 200,
+      "ttfb_s": 0.256,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/config/LiveConfig.java",
+      "bytes": 9208,
+      "sha256": "955db5b1b121b3cc3831894c836be09d17d0e8d5bfae83ed4f8542365982ab77",
+      "headers": {
+        "Content-Length": "9208",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"85c8367061fa0c12751d593961738dde8fdbab40f63763455b827d36358b82aa\""
+      },
+      "total_s": 0.257
+    },
+    {
+      "name": "HomeActivity.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/leanback/java/com/fongmi/android/tv/ui/activity/HomeActivity.java",
+      "status": 200,
+      "ttfb_s": 0.457,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/leanback/java/com/fongmi/android/tv/ui/activity/HomeActivity.java",
+      "bytes": 19822,
+      "sha256": "ea6aee9c410d7882d1b4bbced5e4c4401271bc59f2d6450cfed45f5b8e0e2c85",
+      "headers": {
+        "Content-Length": "19822",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"c790c3e63bd53a4d10d3fde4fa7648301c9410bf46b82629925b30ec1bb43304\""
+      },
+      "total_s": 0.457
+    },
+    {
+      "name": "Site.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/bean/Site.java",
+      "status": 200,
+      "ttfb_s": 0.46,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/bean/Site.java",
+      "bytes": 10771,
+      "sha256": "d3f860ae94f697d6210d00faa88916449d76d75e336c0ac60d748b484abea4b1",
+      "headers": {
+        "Content-Length": "10771",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"b92e4629b1d9d08983d1c75004e029e7ffa70675cbdee2b1f5175652c9041a00\""
+      },
+      "total_s": 0.461
+    },
+    {
+      "name": "fongmi-commit.json",
+      "url": "https://api.github.com/repos/FongMi/TV/commits/fongmi",
+      "status": 200,
+      "ttfb_s": 0.339,
+      "final_url": "https://api.github.com/repos/FongMi/TV/commits/fongmi",
+      "bytes": 4706,
+      "sha256": "90c8aa84c12bf3ba5f48acbe566d531c3b37f75cc37ff302a1762a4f3109ffce",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public, max-age=60, s-maxage=60",
+        "ETag": "W/\"90c8aa84c12bf3ba5f48acbe566d531c3b37f75cc37ff302a1762a4f3109ffce\"",
+        "Last-Modified": "Sun, 06 Dec 2026 16:25:47 GMT",
+        "Content-Length": "4706"
+      },
+      "commit": "cdc311120b03c310f8b475ae89108b6e178a052d",
+      "total_s": 0.34
+    },
+    {
+      "name": "qist-spider.jar",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
+      "status": 200,
+      "ttfb_s": 0.33,
+      "final_url": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
+      "bytes": 1777940,
+      "sha256": "3e8bc9714dbe38248a7482c75b0b8f2f1aedd0da8c26a9ac167cf53b062c1795",
+      "headers": {
+        "Content-Length": "1777940",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "application/octet-stream",
+        "ETag": "\"3cc73ae16d337a4d0008dc5d9cd0f9fd4362bfbe2d87eacaf0e9fbdff4d3365b\""
+      },
+      "total_s": 0.364
+    },
+    {
+      "name": "qist-drpy2.min.js",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "status": 200,
+      "ttfb_s": 0.297,
+      "final_url": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+      "bytes": 111826,
+      "sha256": "67f4f6b460db1ec7ef50585953ce826c5263ca91d72958490ef4702b4e154fe1",
+      "headers": {
+        "Content-Length": "111826",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"58e60f48c4e46db78cae490d28447daa77a5684cbf306d9bbf0e817aa67ea4d2\""
+      },
+      "total_s": 0.299
+    },
+    {
+      "name": "qist-drpy.js",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/js/drpy.js",
+      "status": 200,
+      "ttfb_s": 0.336,
+      "final_url": "https://raw.githubusercontent.com/qist/tvbox/master/js/drpy.js",
+      "bytes": 14134,
+      "sha256": "81884aa26afd32abbdc54843033758748894ea3ed2e32e110478012d5ae69e81",
+      "headers": {
+        "Content-Length": "14134",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"e62d0e431db7df22f764f96ef9b9bbd133906dced47225d2ccec8881ca89352d\""
+      },
+      "total_s": 0.336
+    },
+    {
+      "name": "BaseLoader.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/loader/BaseLoader.java",
+      "status": 200,
+      "ttfb_s": 0.349,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/loader/BaseLoader.java",
+      "bytes": 7673,
+      "sha256": "96b4e62a735c13df71c6a7989009e261e66e1b1f428aa396fde2b27ec1cc26ee",
+      "headers": {
+        "Content-Length": "7673",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"e2057449bbfd3b8215b62bb56a2a2f95ca15eec81e04545ff882aa42f6831b1f\""
+      },
+      "total_s": 0.35
+    },
+    {
+      "name": "SiteApi.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/SiteApi.java",
+      "status": 200,
+      "ttfb_s": 0.348,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/SiteApi.java",
+      "bytes": 17908,
+      "sha256": "68911d9be4f9a4a12a8da0b4a21dbf112b9fe8999e60a11fe82fbc3ed17a196d",
+      "headers": {
+        "Content-Length": "17908",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"a590cd456daa935cce166ec6fac3dcd0b76d621a54927fe0f8925c2785fc6370\""
+      },
+      "total_s": 0.357
+    },
+    {
+      "name": "BaseConfig.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/config/BaseConfig.java",
+      "status": 200,
+      "ttfb_s": 0.444,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/config/BaseConfig.java",
+      "bytes": 5621,
+      "sha256": "bf073f2c214400fe1f9592dbe3577e4f23be28d77bca1966f19fa700cb64527c",
+      "headers": {
+        "Content-Length": "5621",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"f3c7f92fd2e630e984f7d87981e71befce0eda7afcfe87f71eddc0f7009658f5\""
+      },
+      "total_s": 0.445
+    },
+    {
+      "name": "Download.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/catvod/src/main/java/com/github/catvod/net/Download.java",
+      "status": 200,
+      "ttfb_s": 0.394,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/catvod/src/main/java/com/github/catvod/net/Download.java",
+      "bytes": 48074,
+      "sha256": "61eb407b3be225cd0b56e902016224a4dfe0fafbb65e3aca633882a4da3f320a",
+      "headers": {
+        "Content-Length": "48074",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"bba84f33c037fb603322620c668289ea671fe382803072a1b2ea42c9ab59a7d0\""
+      },
+      "total_s": 0.395
+    },
+    {
+      "name": "OkHttp.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/catvod/src/main/java/com/github/catvod/net/OkHttp.java",
+      "status": 200,
+      "ttfb_s": 0.288,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/catvod/src/main/java/com/github/catvod/net/OkHttp.java",
+      "bytes": 10210,
+      "sha256": "2d10a81568364a8c3fd75cbd3f292ecbd126587b60070ef3db3f56c1a26c3616",
+      "headers": {
+        "Content-Length": "10210",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"b10292db47a8492be8ee320f1192dc6a53e723869a805a2e778d5459f454e4e8\""
+      },
+      "total_s": 0.289
+    },
+    {
+      "name": "Constant.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/Constant.java",
+      "status": 200,
+      "ttfb_s": 0.426,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/Constant.java",
+      "bytes": 1372,
+      "sha256": "5da4988340ba95ae6fc666857ea683c67b42088f83c2d43d51f1b263892a61b5",
+      "headers": {
+        "Content-Length": "1372",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"64b181988e84139b5898b6fe8f2187c242159009b694389dd36b6ab13691c51e\""
+      },
+      "total_s": 0.431
+    },
+    {
+      "name": "qist-commits.json",
+      "url": "https://api.github.com/repos/qist/tvbox/commits?path=jar/spider.jar&per_page=6",
+      "status": 200,
+      "ttfb_s": 0.42,
+      "final_url": "https://api.github.com/repos/qist/tvbox/commits?path=jar/spider.jar&per_page=6",
+      "bytes": 21565,
+      "sha256": "bbe369e60d03d7e5b10874723fcea8decd5b2102639f905582d2f5fb527bdf67",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public, max-age=60, s-maxage=60",
+        "ETag": "W/\"bbe369e60d03d7e5b10874723fcea8decd5b2102639f905582d2f5fb527bdf67\"",
+        "Last-Modified": "Sun, 06 Dec 2026 05:25:11 GMT"
+      },
+      "total_s": 0.421
+    },
+    {
+      "name": "cnb-output-fantaiying.json",
+      "url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/fantaiying.json",
+      "status": 200,
+      "ttfb_s": 0.221,
+      "final_url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/fantaiying.json",
+      "bytes": 14685,
+      "sha256": "99679287ad7de32caebf23a760e4342fd5301d842b24d01618d8ee265c7635ca",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Etag": "cdb44dd347e6dedf54d814cf037d26ad920dd25a",
+        "Cache-Control": "no-cache"
+      },
+      "sites": 50,
+      "spider": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2",
+      "wallpaper": "https://动态壁纸.饭.eu.org/",
+      "parses": 0,
+      "lives": 5,
+      "total_s": 0.227
+    },
+    {
+      "name": "cnb-output-feimao.json",
+      "url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/feimao.json",
+      "status": 200,
+      "ttfb_s": 0.207,
+      "final_url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/feimao.json",
+      "bytes": 16385,
+      "sha256": "02431efeac893700d0c0e6b0613c44fa0ac3a4de73fb20c5f9b8116dece44169",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Etag": "f0af319242a6f1b36a101ce1915a1cd723feb94c",
+        "Cache-Control": "no-cache"
+      },
+      "sites": 41,
+      "spider": "http://w.junce.dpdns.org/pandaQ261201.png;md5;5c98ab9adb1c5ae8aecc03749fc007fb",
+      "wallpaper": "https://深色壁纸.xxooo.cf/",
+      "parses": 4,
+      "lives": 1,
+      "total_s": 0.243
+    },
+    {
+      "name": "cnb-output-xiaosa.json",
+      "url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/xiaosa.json",
+      "status": 200,
+      "ttfb_s": 0.205,
+      "final_url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/xiaosa.json",
+      "bytes": 33914,
+      "sha256": "94b7bde1d0e24171b3720b954366948e742413e11edb01796cad56cc97ca6504",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Etag": "6f9764a3dc2dbcc51f71606e6490e8b43e06c63a",
+        "Cache-Control": "no-cache"
+      },
+      "sites": 113,
+      "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261206/hbnQ/0X0/12060933.png;md5;eed94600331e52c853b7d62f621967c8",
+      "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+      "parses": 9,
+      "lives": 1,
+      "total_s": 0.246
+    },
+    {
+      "name": "cnb-output-fongmi.json",
+      "url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/fongmi.json",
+      "status": 200,
+      "ttfb_s": 0.204,
+      "final_url": "https://cnb.cool/Going.Merry/my-tvbox-sources/-/git/raw/main/output/fongmi.json",
+      "bytes": 1502,
+      "sha256": "73e64e432995328504a8fa7f4e5c5ff87ac0d4ed345adfc67e732d1b13394fea",
+      "headers": {
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": "1502",
+        "Etag": "e40d6063bb6dc60f1a8d876950f4319ba30eaaad",
+        "Cache-Control": "no-cache"
+      },
+      "sites": 3,
+      "spider": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar",
+      "wallpaper": null,
+      "parses": 0,
+      "lives": 1,
+      "total_s": 0.204
+    },
+    {
+      "name": "tv-tree.json",
+      "url": "https://api.github.com/repos/FongMi/TV/git/trees/fongmi?recursive=1",
+      "status": 200,
+      "ttfb_s": 0.405,
+      "final_url": "https://api.github.com/repos/FongMi/TV/git/trees/fongmi?recursive=1",
+      "bytes": 443809,
+      "sha256": "123675105092263740d822cb863ef20bef36ea8fb130c809f28f9e15e7e97169",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public, max-age=60, s-maxage=60",
+        "ETag": "W/\"123675105092263740d822cb863ef20bef36ea8fb130c809f28f9e15e7e97169\"",
+        "Last-Modified": "Mon, 07 Dec 2026 06:30:45 GMT"
+      },
+      "commit": "cdc311120b03c310f8b475ae89108b6e178a052d",
+      "total_s": 0.421
+    },
+    {
+      "name": "xiaosa-spider.jar",
+      "url": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261206/hbnQ/0X0/12060933.png",
+      "status": 200,
+      "ttfb_s": 0.426,
+      "final_url": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261206/hbnQ/0X0/12060933.png",
+      "bytes": 1777940,
+      "sha256": "3e8bc9714dbe38248a7482c75b0b8f2f1aedd0da8c26a9ac167cf53b062c1795",
+      "headers": {
+        "Content-Type": "image/png",
+        "Content-Length": "1777940",
+        "Cache-Control": "public, max-age=14400, s-maxage=28800",
+        "ETag": "\"eed94600331e52c853b7d62f621967c8\"",
+        "Last-Modified": "Sun, 06 Dec 2026 01:33:58 GMT",
+        "Age": "101575"
+      },
+      "total_s": 0.475
+    },
+    {
+      "name": "QuickModule.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/quickjs/src/main/java/com/fongmi/quickjs/utils/Module.java",
+      "status": 200,
+      "ttfb_s": 0.34,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/quickjs/src/main/java/com/fongmi/quickjs/utils/Module.java",
+      "bytes": 5022,
+      "sha256": "3f8c4887af8db530d6560491de3b01d3b9cc632fe9a11b7c9b283c3eeaecf420",
+      "headers": {
+        "Content-Length": "5022",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"773dbbdddadb4de22b831c2b8a90017e19b8856b116fec0679d02317f3e0f205\""
+      },
+      "total_s": 0.34
+    },
+    {
+      "name": "SpiderLoader.java",
+      "url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/loader/SpiderLoader.java",
+      "status": 200,
+      "ttfb_s": 0.313,
+      "final_url": "https://raw.githubusercontent.com/FongMi/TV/fongmi/app/src/main/java/com/fongmi/android/tv/api/loader/SpiderLoader.java",
+      "bytes": 5491,
+      "sha256": "7ab5afef658dd4f718b3df7844625185a4dc9e5c874f5d736090ca2da43ca91d",
+      "headers": {
+        "Content-Length": "5491",
+        "Cache-Control": "max-age=300",
+        "Content-Type": "text/plain; charset=utf-8",
+        "ETag": "\"723bef6ef73d5f0833a57583ee8f46323cb85af2218d6c684e11d5f9bfe7394d\""
+      },
+      "total_s": 0.313
+    }
+  ],
+  "historical_aggregate": [
+    {
+      "revision": "c4d46d4^",
+      "resolved_commit": "22ad227351e759ff36495713737948842193b2ee",
+      "bytes": 91245,
+      "sites": 301,
+      "spider": "https://ss1.eisite.cn/autoupload/f/eja2s/20261102/WU58/0X0/fm261102c.png;md5;6a396033ae45efee57ba789f91d7123e",
+      "first_site": {
+        "key": "豆瓣",
+        "name": "🐼┃QQ频道：肥猫宝贝┃",
+        "type": 3,
+        "api": "csp_Douban",
+        "searchable": 0
+      }
+    },
+    {
+      "revision": "c4d46d4",
+      "resolved_commit": "c4d46d4982966179edb289e5f0c44c827ab2c047",
+      "bytes": 62054,
+      "sites": 163,
+      "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;decb609b673019e18512dc3a96b6a252",
+      "first_site": {
+        "key": "drpy_js_豆瓣",
+        "name": "搜索 • 豆瓣",
+        "type": 3,
+        "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+        "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/drpy.js",
+        "searchable": 1,
+        "quickSearch": 0,
+        "changeable": 0
+      }
+    },
+    {
+      "revision": "e04ebcf",
+      "resolved_commit": "e04ebcf9f8b7beabfc4364c729570d3028946b5d",
+      "bytes": 91251,
+      "sites": 301,
+      "spider": "https://ss1.eisite.cn/autoupload/f/eja2s/20261102/WU58/0X0/fm261102c.png;md5;6a396033ae45efee57ba789f91d7123e",
+      "first_site": {
+        "key": "豆瓣",
+        "name": "🐼┃QQ频道：肥猫宝贝┃",
+        "type": 3,
+        "api": "csp_Douban",
+        "searchable": 0
+      }
+    },
+    {
+      "revision": "61d3977",
+      "resolved_commit": "61d39770041e6b8625cc1d9b26ff1e5a79ddb786",
+      "bytes": 62060,
+      "sites": 163,
+      "spider": "https://raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar;md5;decb609b673019e18512dc3a96b6a252",
+      "first_site": {
+        "key": "drpy_js_豆瓣",
+        "name": "搜索 • 豆瓣",
+        "type": 3,
+        "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
+        "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/drpy.js",
+        "searchable": 1,
+        "quickSearch": 0,
+        "changeable": 0
+      }
+    }
+  ],
+  "parsing_microbenchmark": {
+    "cnb": {
+      "runtime": "CPython 3.10.12",
+      "loops_per_sample": 1000,
+      "samples": 5,
+      "ms_per_parse_samples": [
+        0.3627253839986224,
+        0.3242708540001331,
+        0.3126769720001903,
+        0.33048976700047206,
+        0.30280090699852735
+      ],
+      "mean_ms_per_parse": 0.32659277679958904,
+      "scope": "Desktop JSON parsing only; not Android, JAR loading, or home rendering"
+    },
+    "github": {
+      "runtime": "CPython 3.10.12",
+      "loops_per_sample": 1000,
+      "samples": 5,
+      "ms_per_parse_samples": [
+        0.31211107700073626,
+        0.3111522640010662,
+        0.3174770969999372,
+        0.3360470730003726,
+        0.33096323599966126
+      ],
+      "mean_ms_per_parse": 0.3215501494003547,
+      "scope": "Desktop JSON parsing only; not Android, JAR loading, or home rendering"
+    }
+  },
+  "fongmi_commit": "cdc311120b03c310f8b475ae89108b6e178a052d",
+  "fongmi_source_verification": [
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/api/config/VodConfig.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "fe8872f3f4e3fce25736dae2b9111186cf2ddbbe"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/api/loader/JarLoader.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "c7cab88da3bd189f0b73af8af73f5ad65e6a378a"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/api/loader/JsLoader.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "5395e2e488cae61595fa70340e9e67699533b999"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/model/SiteViewModel.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "6caf2594eb23388c501593a0a8f1a825e60a5ae5"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/api/config/LiveConfig.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "f087d0f29000b0a69c53dfae9bd8002b85622c59"
+    },
+    {
+      "path": "app/src/leanback/java/com/fongmi/android/tv/ui/activity/HomeActivity.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "4b8a2c24a794a57a56d6ac411315de89bed7c7d5"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/bean/Site.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "e9922feda644310c661174320b23232b1a1f1748"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/api/loader/BaseLoader.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "a4129fc79a16c2920907d184c8e264dd49435cb3"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/api/SiteApi.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "854bc33b689f8654dda3eb81d6a9c5121facb1ec"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/api/config/BaseConfig.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "4b8096248630a0276c0527bd27c0d1511ec33be4"
+    },
+    {
+      "path": "catvod/src/main/java/com/github/catvod/net/Download.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "9199b46c96d08d26f49663ea43dd879a038456bb"
+    },
+    {
+      "path": "catvod/src/main/java/com/github/catvod/net/OkHttp.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "a18050020acee6f0a854499e6390b30ec1c39f28"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/Constant.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "1e6da8f4f99b596bc8a8064795edb244cb48af68"
+    },
+    {
+      "path": "quickjs/src/main/java/com/fongmi/quickjs/utils/Module.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "01f3d7b9c3d6d53874b8bbbec4f26671a8458db2"
+    },
+    {
+      "path": "app/src/main/java/com/fongmi/android/tv/api/loader/SpiderLoader.java",
+      "matches_commit_tree": true,
+      "blob_sha1": "14903668e04c0c2ede7b04185a7d772be121898c"
+    }
+  ],
+  "cnb_sites_with_raw_github_references": 40,
+  "jar_comparison": {
+    "qist_md5": "eed94600331e52c853b7d62f621967c8",
+    "xiaosa_md5": "eed94600331e52c853b7d62f621967c8",
+    "same_bytes": true,
+    "bytes": 1777940
+  },
+  "qist_recent_jar_commits": [
+    {
+      "sha": "0ca8daf182aae8200f79222a09211fb4dd4ad281",
+      "date": "2026-12-06T05:25:11Z",
+      "subject": "更新源 202612060525"
+    },
+    {
+      "sha": "3f18414bf28f409b771657bef2fc6d2777f4a585",
+      "date": "2026-12-05T05:25:28Z",
+      "subject": "更新源 202612050525"
+    },
+    {
+      "sha": "bc6f99c763d2e4250ec4ca951689720b23aded45",
+      "date": "2026-12-04T05:26:54Z",
+      "subject": "更新源 202612040526"
+    },
+    {
+      "sha": "a4179c77037dabb34c79c8a157e60dba717ab569",
+      "date": "2026-12-03T05:33:23Z",
+      "subject": "更新源 202612030533"
+    },
+    {
+      "sha": "597a51db0251e4467c6ad725f4fe1d2386ee1ca7",
+      "date": "2026-12-02T05:32:28Z",
+      "subject": "更新源 202612020532"
+    },
+    {
+      "sha": "fd646874d161ec77803337394deca1075514c5dd",
+      "date": "2026-11-30T05:29:06Z",
+      "subject": "更新源 202611300529"
+    }
+  ]
+}

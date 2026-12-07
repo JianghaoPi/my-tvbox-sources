@@ -15,12 +15,16 @@ main:
           script:
             - 'pip install -r requirements.txt'
             - 'python scripts/selftest_sources.py'
+            - 'python scripts/selftest_mirror.py'
             - 'python scripts/selftest_status.py'
             - 'python scripts/selftest_live.py'
             - 'python scripts/update.py'
         - name: live sources
           script:
             - 'python scripts/live.py --aggregate output/aggregate.json'
+        - name: mirror GitHub dependencies to CNB
+          script:
+            - 'python scripts/mirror.py'
         - name: commit outputs
           script:
             - 'bash scripts/cnb_push.sh'

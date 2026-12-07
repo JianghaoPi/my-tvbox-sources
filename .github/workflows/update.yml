@@ -32,6 +32,7 @@ jobs:
       - name: Test source handling
         run: |
           python scripts/selftest_sources.py
+          python scripts/selftest_mirror.py
           python scripts/selftest_status.py
           python scripts/selftest_live.py
 

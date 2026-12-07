@@ -1,0 +1,2 @@
+# Mirrored upstream files retain their original whitespace and are generated.
+output/mirror/** -whitespace linguist-vendored=true
