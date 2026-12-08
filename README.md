@@ -78,13 +78,13 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 当前源状态
 
 <!-- STATUS-START -->
-> 自动更新于 2026-12-07 20:25（12/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
+> 自动更新于 2026-12-08 11:54（12/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
 
 | 源 | 状态 | 生效地址 | 站点 | 错误 |
 |---|---|---|---|---|
 | 肥猫 | ✅ | http://肥猫.net/ | 41 | - |
 | 饭太硬 | ✅ | https://www.饭太硬.cc/tv | 50 | - |
-| 王二小 | ✅ | https://d.kstore.dev/download/9280/wex.json | 98 | - |
+| 王二小 | ✅ | https://d.kstore.dev/download/9280/wex.json | 97 | - |
 | 摸鱼 | ✅ | http://我不是.摸鱼儿.cc/ | 104 | - |
 | 小米 | ✅ | https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpide... | 47 | - |
 | 小盒子（单仓） | ✅ | http://xhztv.top/xhz/ | 54 | - |
@@ -99,13 +99,13 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 直播源状态
 
 <!-- LIVE-START -->
-> 直播源自动更新于 2026-12-07 20:33：上游 4/4 可用，产出 **374** 频道 / **682** 条有效地址（原始 1819，测速剔除失效 1137）。 手动触发：Actions → update → Run workflow。
+> 直播源自动更新于 2026-12-08 12:03：上游 4/4 可用，产出 **378** 频道 / **692** 条有效地址（原始 1821，测速剔除失效 1129）。 手动触发：Actions → update → Run workflow。
 
 | 直播源 | 状态 | 生效地址 | 素材条目 | 贡献地址 | 错误 |
 |---|---|---|---|---|---|
 | fanmingming/live（IPV6直连） | ✅ | https://raw.githubusercontent.com/fanmingming/live/m... | 82 | 82 | - |
-| iptv-org（中国） | ✅ | https://iptv-org.github.io/iptv/countries/cn.m3u | 156 | 156 | - |
-| iptv-org（中文语区） | ✅ | https://iptv-org.github.io/iptv/languages/zho.m3u | 229 | 81 | - |
+| iptv-org（中国） | ✅ | https://iptv-org.github.io/iptv/countries/cn.m3u | 158 | 158 | - |
+| iptv-org（中文语区） | ✅ | https://iptv-org.github.io/iptv/languages/zho.m3u | 231 | 81 | - |
 | Guovin/iptv-api（每日自选） | ✅ | https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/outpu... | 1616 | 1500 | - |
 <!-- LIVE-END -->
 

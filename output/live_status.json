@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-07 20:33:56",
+ "updated_at": "2026-12-08 12:03:25",
  "repo": "JianghaoPi/my-tvbox-sources",
  "epg": "https://live.fanmingming.cn/e.xml",
  "summary": {
   "upstream_total": 4,
   "upstream_ok": 4,
-  "channels_raw": 796,
-  "urls_raw": 1819,
-  "channels_out": 374,
-  "urls_out": 682,
+  "channels_raw": 797,
+  "urls_raw": 1821,
+  "channels_out": 378,
+  "urls_out": 692,
   "groups": 55,
-  "probe_seconds": 497
+  "probe_seconds": 557
  },
  "sources": [
   {
@@ -21,7 +21,7 @@
    "error": "",
    "entries": 82,
    "urls": 82,
-   "last_success_at": "2026-12-07 20:33:56",
+   "last_success_at": "2026-12-08 12:03:25",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
@@ -43,9 +43,9 @@
    "ok": true,
    "used_url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
    "error": "",
-   "entries": 156,
-   "urls": 156,
-   "last_success_at": "2026-12-07 20:33:56",
+   "entries": 158,
+   "urls": 158,
+   "last_success_at": "2026-12-08 12:03:25",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
@@ -54,11 +54,11 @@
     152,
     152,
     152,
-    152,
     153,
     153,
     156,
-    156
+    156,
+    158
    ]
   },
   {
@@ -67,9 +67,9 @@
    "ok": true,
    "used_url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
    "error": "",
-   "entries": 229,
+   "entries": 231,
    "urls": 81,
-   "last_success_at": "2026-12-07 20:33:56",
+   "last_success_at": "2026-12-08 12:03:25",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
@@ -93,7 +93,7 @@
    "error": "",
    "entries": 1616,
    "urls": 1500,
-   "last_success_at": "2026-12-07 20:33:56",
+   "last_success_at": "2026-12-08 12:03:25",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
