@@ -78,7 +78,7 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 当前源状态
 
 <!-- STATUS-START -->
-> 自动更新于 2026-12-08 11:54（12/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
+> 自动更新于 2026-12-09 09:05（12/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
 
 | 源 | 状态 | 生效地址 | 站点 | 错误 |
 |---|---|---|---|---|
@@ -88,7 +88,7 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 | 摸鱼 | ✅ | http://我不是.摸鱼儿.cc/ | 104 | - |
 | 小米 | ✅ | https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpide... | 47 | - |
 | 小盒子（单仓） | ✅ | http://xhztv.top/xhz/ | 54 | - |
-| 潇洒 | ✅ | https://9877.kstore.space/sun.json | 113 | - |
+| 潇洒 | ✅ | https://9877.kstore.space/sun.json | 112 | - |
 | FongMi（本地/WebDAV示例） | ✅ | https://raw.githubusercontent.com/FongMi/CatVodSpider/mai... | 3 | - |
 | qist家庭合集 | ✅ | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json | 161 | - |
 | 南风 | ✅ | https://raw.githubusercontent.com/yoursmile66/TVBox/main/... | 100 | - |
@@ -99,7 +99,7 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 直播源状态
 
 <!-- LIVE-START -->
-> 直播源自动更新于 2026-12-08 12:03：上游 4/4 可用，产出 **378** 频道 / **692** 条有效地址（原始 1821，测速剔除失效 1129）。 手动触发：Actions → update → Run workflow。
+> 直播源自动更新于 2026-12-09 09:12：上游 4/4 可用，产出 **382** 频道 / **690** 条有效地址（原始 1821，测速剔除失效 1131）。 手动触发：Actions → update → Run workflow。
 
 | 直播源 | 状态 | 生效地址 | 素材条目 | 贡献地址 | 错误 |
 |---|---|---|---|---|---|
