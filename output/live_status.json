@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09 09:12:41",
+ "updated_at": "2026-12-09 23:54:03",
  "repo": "JianghaoPi/my-tvbox-sources",
  "epg": "https://live.fanmingming.cn/e.xml",
  "summary": {
@@ -7,10 +7,10 @@
   "upstream_ok": 4,
   "channels_raw": 797,
   "urls_raw": 1821,
-  "channels_out": 382,
-  "urls_out": 690,
+  "channels_out": 381,
+  "urls_out": 695,
   "groups": 55,
-  "probe_seconds": 432
+  "probe_seconds": 496
  },
  "sources": [
   {
@@ -21,7 +21,7 @@
    "error": "",
    "entries": 82,
    "urls": 82,
-   "last_success_at": "2026-12-09 09:12:41",
+   "last_success_at": "2026-12-09 23:54:03",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
@@ -45,18 +45,18 @@
    "error": "",
    "entries": 158,
    "urls": 158,
-   "last_success_at": "2026-12-09 09:12:41",
+   "last_success_at": "2026-12-09 23:54:03",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
     152,
     152,
     152,
-    152,
     153,
     153,
     156,
     156,
+    158,
     158,
     158
    ]
@@ -69,7 +69,7 @@
    "error": "",
    "entries": 231,
    "urls": 81,
-   "last_success_at": "2026-12-09 09:12:41",
+   "last_success_at": "2026-12-09 23:54:03",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
@@ -93,7 +93,7 @@
    "error": "",
    "entries": 1616,
    "urls": 1500,
-   "last_success_at": "2026-12-09 09:12:41",
+   "last_success_at": "2026-12-09 23:54:03",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
