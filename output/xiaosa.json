@@ -1,5 +1,5 @@
 {
- "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261215/wRqW/0X0/12152047.png;md5;260a6e2c2dd44fc5cf219d025db1bbcb",
+ "spider": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261216/AbPf/0X0/12162123.png;md5;bdad398303a38c5ae0715baf490fa484",
  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
  "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
@@ -422,8 +422,8 @@
    "changeable": 1,
    "ext": {
     "site": [
-     "http://oo.sduc.site",
-     "http://sd.sduc.site"
+     "http://sd.sduc.live",
+     "http://go.sduc.store"
     ]
    },
    "timeout": 60
