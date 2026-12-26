@@ -78,7 +78,7 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 当前源状态
 
 <!-- STATUS-START -->
-> 自动更新于 2026-12-26 17:16（11/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
+> 自动更新于 2026-12-27 03:15（8/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
 
 | 源 | 状态 | 生效地址 | 站点 | 错误 |
 |---|---|---|---|---|
@@ -88,18 +88,18 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 | 摸鱼 | ✅ | http://我不是.摸鱼儿.cc/ | 101 | - |
 | 小米 | ✅ | https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpide... | 49 | - |
 | 小盒子（单仓） | ✅ | http://xhztv.top/xhz/ | 54 | - |
-| 潇洒 | ✅ | https://9877.kstore.space/sun.json | 112 | - |
+| 潇洒 | 📦 缓存兜底 | - | 112 | 9877.kstore.space/sun.json: ReadTimeout; raw.githubusercontent.com/qist/tvbox... |
 | FongMi（本地/WebDAV示例） | 📦 缓存兜底 | - | 2 | raw.githubusercontent.com/FongMi/CatVodSpider/main: HTTP 404; cdn.jsdelivr.ne... |
-| qist家庭合集 | ✅ | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json | 154 | - |
+| qist家庭合集 | 📦 缓存兜底 | - | 154 | raw.githubusercontent.com/qist/tvbox/master/jsm.js: HTTP 503; cdn.jsdelivr.ne... |
 | 南风 | ✅ | https://raw.githubusercontent.com/yoursmile66/TVBox/main/... | 101 | - |
-| 香雅情 | ✅ | https://raw.githubusercontent.com/xyq254245/xyqonlinerule... | 48 | - |
+| 香雅情 | 📦 缓存兜底 | - | 48 | raw.githubusercontent.com/xyq254245/xyqonlinerule/: 爬虫依赖 HTTP 503; cdn.jsdeli... |
 | 老刘备 | ✅ | https://raw.liucn.cc/box/m.json | 234 | - |
 <!-- STATUS-END -->
 
 ## 直播源状态
 
 <!-- LIVE-START -->
-> 直播源自动更新于 2026-12-26 17:23：上游 4/4 可用，产出 **378** 频道 / **690** 条有效地址（原始 1833，测速剔除失效 1143）。 手动触发：Actions → update → Run workflow。
+> 直播源自动更新于 2026-12-27 03:23：上游 4/4 可用，产出 **373** 频道 / **689** 条有效地址（原始 1833，测速剔除失效 1144）。 手动触发：Actions → update → Run workflow。
 
 | 直播源 | 状态 | 生效地址 | 素材条目 | 贡献地址 | 错误 |
 |---|---|---|---|---|---|
