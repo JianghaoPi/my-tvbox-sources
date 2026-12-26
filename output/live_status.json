@@ -1,16 +1,16 @@
 {
- "updated_at": "2026-12-26 04:28:50",
+ "updated_at": "2026-12-26 17:23:30",
  "repo": "JianghaoPi/my-tvbox-sources",
  "epg": "https://live.fanmingming.cn/e.xml",
  "summary": {
   "upstream_total": 4,
   "upstream_ok": 4,
-  "channels_raw": 809,
-  "urls_raw": 1834,
-  "channels_out": 386,
-  "urls_out": 700,
-  "groups": 56,
-  "probe_seconds": 482
+  "channels_raw": 808,
+  "urls_raw": 1833,
+  "channels_out": 378,
+  "urls_out": 690,
+  "groups": 55,
+  "probe_seconds": 422
  },
  "sources": [
   {
@@ -21,7 +21,7 @@
    "error": "",
    "entries": 82,
    "urls": 82,
-   "last_success_at": "2026-12-26 04:28:50",
+   "last_success_at": "2026-12-26 17:23:30",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
@@ -43,22 +43,22 @@
    "ok": true,
    "used_url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
    "error": "",
-   "entries": 159,
-   "urls": 159,
-   "last_success_at": "2026-12-26 04:28:50",
+   "entries": 158,
+   "urls": 158,
+   "last_success_at": "2026-12-26 17:23:30",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
     158,
     158,
-    158,
     159,
     159,
     159,
     159,
     159,
     159,
-    159
+    159,
+    158
    ]
   },
   {
@@ -69,7 +69,7 @@
    "error": "",
    "entries": 243,
    "urls": 92,
-   "last_success_at": "2026-12-26 04:28:50",
+   "last_success_at": "2026-12-26 17:23:30",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [
@@ -77,10 +77,10 @@
     81,
     81,
     81,
-    81,
     80,
     80,
     91,
+    92,
     92,
     92
    ]
@@ -93,7 +93,7 @@
    "error": "",
    "entries": 1616,
    "urls": 1501,
-   "last_success_at": "2026-12-26 04:28:50",
+   "last_success_at": "2026-12-26 17:23:30",
    "last_failure_at": null,
    "consecutive_failures": 0,
    "urls_trend": [

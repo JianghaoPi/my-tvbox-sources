@@ -78,7 +78,7 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 当前源状态
 
 <!-- STATUS-START -->
-> 自动更新于 2026-12-26 04:20（11/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
+> 自动更新于 2026-12-26 17:16（11/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
 
 | 源 | 状态 | 生效地址 | 站点 | 错误 |
 |---|---|---|---|---|
@@ -99,12 +99,12 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 直播源状态
 
 <!-- LIVE-START -->
-> 直播源自动更新于 2026-12-26 04:28：上游 4/4 可用，产出 **386** 频道 / **700** 条有效地址（原始 1834，测速剔除失效 1134）。 手动触发：Actions → update → Run workflow。
+> 直播源自动更新于 2026-12-26 17:23：上游 4/4 可用，产出 **378** 频道 / **690** 条有效地址（原始 1833，测速剔除失效 1143）。 手动触发：Actions → update → Run workflow。
 
 | 直播源 | 状态 | 生效地址 | 素材条目 | 贡献地址 | 错误 |
 |---|---|---|---|---|---|
 | fanmingming/live（IPV6直连） | ✅ | https://raw.githubusercontent.com/fanmingming/live/m... | 82 | 82 | - |
-| iptv-org（中国） | ✅ | https://iptv-org.github.io/iptv/countries/cn.m3u | 159 | 159 | - |
+| iptv-org（中国） | ✅ | https://iptv-org.github.io/iptv/countries/cn.m3u | 158 | 158 | - |
 | iptv-org（中文语区） | ✅ | https://iptv-org.github.io/iptv/languages/zho.m3u | 243 | 92 | - |
 | Guovin/iptv-api（每日自选） | ✅ | https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/outpu... | 1616 | 1501 | - |
 <!-- LIVE-END -->
