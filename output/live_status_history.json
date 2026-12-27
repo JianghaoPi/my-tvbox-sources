@@ -1,27 +1,6 @@
 {
  "runs": [
   {
-   "ts": "2026-11-22 18:41:58",
-   "sources": {
-    "fmml": {
-     "ok": true,
-     "urls": 82
-    },
-    "iptv-org-cn": {
-     "ok": true,
-     "urls": 151
-    },
-    "iptv-org-zho": {
-     "ok": true,
-     "urls": 78
-    },
-    "iptv-api": {
-     "ok": true,
-     "urls": 1500
-    }
-   }
-  },
-  {
    "ts": "2026-11-23 05:03:01",
    "sources": {
     "fmml": {
@@ -1241,6 +1220,27 @@
   },
   {
    "ts": "2026-12-27 17:48:56",
+   "sources": {
+    "fmml": {
+     "ok": true,
+     "urls": 82
+    },
+    "iptv-org-cn": {
+     "ok": true,
+     "urls": 158
+    },
+    "iptv-org-zho": {
+     "ok": true,
+     "urls": 92
+    },
+    "iptv-api": {
+     "ok": true,
+     "urls": 1501
+    }
+   }
+  },
+  {
+   "ts": "2026-12-28 03:28:07",
    "sources": {
     "fmml": {
      "ok": true,

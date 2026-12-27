@@ -78,16 +78,16 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 当前源状态
 
 <!-- STATUS-START -->
-> 自动更新于 2026-12-27 17:40（11/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
+> 自动更新于 2026-12-28 03:20（11/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
 
 | 源 | 状态 | 生效地址 | 站点 | 错误 |
 |---|---|---|---|---|
 | 肥猫 | ✅ | http://肥猫.net/ | 43 | - |
 | 饭太硬 | ✅ | https://www.饭太硬.cc/tv | 49 | - |
 | 王二小 | ✅ | https://d.kstore.dev/download/9280/wex.json | 99 | - |
-| 摸鱼 | ✅ | http://我不是.摸鱼儿.cc/ | 101 | - |
+| 摸鱼 | ✅ | http://我不是.摸鱼儿.cc/ | 100 | - |
 | 小米 | ✅ | https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpide... | 49 | - |
-| 小盒子（单仓） | ✅ | http://xhztv.top/xhz/ | 54 | - |
+| 小盒子（单仓） | ✅ | http://xhztv.top/xhz/ | 123 | - |
 | 潇洒 | ✅ | https://9877.kstore.space/sun.json | 111 | - |
 | FongMi（本地/WebDAV示例） | 📦 缓存兜底 | - | 2 | raw.githubusercontent.com/FongMi/CatVodSpider/main: HTTP 404; cdn.jsdelivr.ne... |
 | qist家庭合集 | ✅ | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json | 153 | - |
@@ -99,7 +99,7 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 直播源状态
 
 <!-- LIVE-START -->
-> 直播源自动更新于 2026-12-27 17:48：上游 4/4 可用，产出 **372** 频道 / **675** 条有效地址（原始 1833，测速剔除失效 1158）。 手动触发：Actions → update → Run workflow。
+> 直播源自动更新于 2026-12-28 03:28：上游 4/4 可用，产出 **380** 频道 / **697** 条有效地址（原始 1833，测速剔除失效 1136）。 手动触发：Actions → update → Run workflow。
 
 | 直播源 | 状态 | 生效地址 | 素材条目 | 贡献地址 | 错误 |
 |---|---|---|---|---|---|
