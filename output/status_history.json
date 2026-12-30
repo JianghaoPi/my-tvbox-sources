@@ -1,71 +1,6 @@
 {
  "runs": [
   {
-   "ts": "2026-11-25 07:41:56",
-   "sources": {
-    "feimao": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 4437
-    },
-    "fantaiying": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 984
-    },
-    "wangerxiao": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 1058
-    },
-    "moyu": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 2914
-    },
-    "xiaomi": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 2159
-    },
-    "4k": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 191
-    },
-    "xiaosa": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 1324
-    },
-    "fongmi": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 307
-    },
-    "qist": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 301
-    },
-    "nanfeng": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 763
-    },
-    "xyq": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 221
-    },
-    "liucn": {
-     "ok": true,
-     "cached": false,
-     "latency_ms": 407
-    }
-   }
-  },
-  {
    "ts": "2026-11-25 19:54:56",
    "sources": {
     "feimao": {
@@ -3897,6 +3832,71 @@
      "ok": true,
      "cached": false,
      "latency_ms": 388
+    }
+   }
+  },
+  {
+   "ts": "2026-12-30 18:08:43",
+   "sources": {
+    "feimao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1078
+    },
+    "fantaiying": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 997
+    },
+    "wangerxiao": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1409
+    },
+    "moyu": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 2674
+    },
+    "xiaomi": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 852
+    },
+    "4k": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 479
+    },
+    "xiaosa": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 1537
+    },
+    "fongmi": {
+     "ok": false,
+     "cached": true,
+     "latency_ms": 451
+    },
+    "qist": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 177
+    },
+    "nanfeng": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 700
+    },
+    "xyq": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 134
+    },
+    "liucn": {
+     "ok": true,
+     "cached": false,
+     "latency_ms": 274
     }
    }
   }
