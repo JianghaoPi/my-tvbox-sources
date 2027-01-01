@@ -78,7 +78,7 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 当前源状态
 
 <!-- STATUS-START -->
-> 自动更新于 2027-01-01 05:08（11/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
+> 自动更新于 2027-01-01 18:30（11/12 源通过配置及 JAR 检查，未验证逐站播放）。 手动触发：Actions → update → Run workflow。
 
 | 源 | 状态 | 生效地址 | 站点 | 错误 |
 |---|---|---|---|---|
@@ -90,7 +90,7 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 | 小盒子（单仓） | ✅ | http://xhztv.top/xhz/ | 123 | - |
 | 潇洒 | ✅ | https://9877.kstore.space/sun.json | 106 | - |
 | FongMi（本地/WebDAV示例） | 📦 缓存兜底 | - | 2 | raw.githubusercontent.com/FongMi/CatVodSpider/main: HTTP 404; cdn.jsdelivr.ne... |
-| qist家庭合集 | ✅ | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json | 158 | - |
+| qist家庭合集 | ✅ | https://raw.githubusercontent.com/qist/tvbox/master/jsm.json | 153 | - |
 | 南风 | ✅ | https://raw.githubusercontent.com/yoursmile66/TVBox/main/... | 101 | - |
 | 香雅情 | ✅ | https://raw.githubusercontent.com/xyq254245/xyqonlinerule... | 48 | - |
 | 老刘备 | ✅ | https://raw.liucn.cc/box/m.json | 234 | - |
@@ -99,13 +99,13 @@ CNB 管线在点播和直播更新之后运行 `python scripts/mirror.py`，把�
 ## 直播源状态
 
 <!-- LIVE-START -->
-> 直播源自动更新于 2027-01-01 05:16：上游 4/4 可用，产出 **370** 频道 / **665** 条有效地址（原始 1835，测速剔除失效 1170）。 手动触发：Actions → update → Run workflow。
+> 直播源自动更新于 2027-01-01 18:38：上游 4/4 可用，产出 **372** 频道 / **688** 条有效地址（原始 1836，测速剔除失效 1148）。 手动触发：Actions → update → Run workflow。
 
 | 直播源 | 状态 | 生效地址 | 素材条目 | 贡献地址 | 错误 |
 |---|---|---|---|---|---|
 | fanmingming/live（IPV6直连） | ✅ | https://raw.githubusercontent.com/fanmingming/live/m... | 82 | 82 | - |
 | iptv-org（中国） | ✅ | https://iptv-org.github.io/iptv/countries/cn.m3u | 161 | 161 | - |
-| iptv-org（中文语区） | ✅ | https://iptv-org.github.io/iptv/languages/zho.m3u | 245 | 91 | - |
+| iptv-org（中文语区） | ✅ | https://iptv-org.github.io/iptv/languages/zho.m3u | 246 | 92 | - |
 | Guovin/iptv-api（每日自选） | ✅ | https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/outpu... | 1616 | 1501 | - |
 <!-- LIVE-END -->
 
